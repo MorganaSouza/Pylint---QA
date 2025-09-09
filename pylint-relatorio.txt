@@ -1,0 +1,10 @@
+************* Module exemplo
+exemplo.py:22:0: C0304: Final newline missing (missing-final-newline)
+exemplo.py:16:4: C0103: Constant name "a" doesn't conform to UPPER_CASE naming style (invalid-name)
+exemplo.py:17:4: C0103: Constant name "b" doesn't conform to UPPER_CASE naming style (invalid-name)
+exemplo.py:20:4: C0103: Constant name "x" doesn't conform to UPPER_CASE naming style (invalid-name)
+exemplo.py:21:4: C0103: Constant name "y" doesn't conform to UPPER_CASE naming style (invalid-name)
+exemplo.py:5:0: W0611: Unused import os (unused-import)
+
+-----------------------------------
+Your code has been rated at 5.00/10

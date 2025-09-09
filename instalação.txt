@@ -1,0 +1,47 @@
+Ferramenta escolhida: Pylint
+
+O que é o Pylint?
+
+O Pylint é uma ferramenta de análise estática para Python.
+Ele serve para verificar erros, avisar sobre más práticas e garantir que o código siga o padrão de estilo recomendado (PEP8).
+Além disso, o Pylint gera uma nota de 0 a 10 para a qualidade do código.
+
+Como instalar o Python
+
+Baixe o instalador em: https://www.python.org/downloads/
+
+Durante a instalação, marque a opção “Add Python to PATH”.
+
+Depois, confirme no terminal:
+
+python --version
+
+Como instalar o Pylint
+
+No terminal (ou PowerShell), digite:
+
+pip install pylint
+
+
+Verifique se foi instalado corretamente:
+
+pylint --version
+
+Como usar o Pylint
+
+Crie um arquivo Python (por exemplo, codentrada.py).
+
+Execute o comando:
+
+pylint codentrada.py
+
+
+O Pylint vai analisar o código e exibir um relatório com:
+
+Erros
+
+Avisos
+
+Sugestões de melhorias
+
+Nota final para o código
